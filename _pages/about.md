@@ -3,7 +3,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Environmental Geochemist | Geoarchaeologist
+subtitle: Environmental Geochemist / Analytical Chemist
 
 profile:
   align: right
@@ -28,27 +28,5 @@ latest_posts:
 
 ---
 
-I am an environmental geochemist and geoarchaeologist with an
-interdisciplinary background in chemistry, earth sciences and
-palaeoenvironmental research. I completed my PhD at the University
-of Oslo, Norway, in October 2025.
+I am an environmental geochemist and analytical chemist with an interdisciplinary background in chemistry, earth sciences, and palaeoenvironmental research. I completed my PhD at the University of Oslo, Norway, in October 2025. My research focuses on reconstructing past human-climate-environment interactions using molecular biomarkers and complementary geochemical proxies preserved in diverse environmental archives. My research experience includes organic geochemical biomarkers, stable isotope analysis, GDGT-based palaeoclimate reconstruction, polycyclic aromatic hydrocarbons (PAHs), faecal biomarkers and environmental contamination studies. I have experience with analytical techniques including GC-MS, LC-MS and IRMS, alongside environmental data analysis using R and GIS tools. Beyond research, I have contributed to university teaching, laboratory development and analytical training. I am interested in research and professional opportunities involving environmental monitoring, geochemistry, environmental assessment, and sustainable management of natural systems.
 
-My research focuses on reconstructing past environmental conditions
-and investigating long-term interactions between humans and their
-environment. My doctoral research examined Early Palaeolithic
-landscapes in Central Asia, particularly the Khovaling Loess Plateau
-of southern Tajikistan, using molecular biomarkers and complementary
-geochemical proxies preserved in loess-palaeosol sequences.
-
-My research experience includes organic geochemical biomarkers,
-stable isotope analysis, GDGT-based palaeoclimate reconstruction,
-polycyclic aromatic hydrocarbons, faecal biomarkers and
-environmental contamination studies. I have experience with
-analytical techniques including GC-MS, LC-MS and IRMS, alongside
-environmental data analysis using R and GIS tools.
-
-Beyond research, I have contributed to university teaching,
-laboratory development and analytical training. I am interested
-in research and professional opportunities involving environmental
-monitoring, geochemistry, environmental assessment and
-sustainable management of natural systems.
